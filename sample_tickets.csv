@@ -1,0 +1,6 @@
+ticket_id,category,priority,resolution_hours,sla_hours
+T1,Network,High,2.5,4
+T2,Access,Medium,10,8
+T3,Network,Low,3,24
+T4,Hardware,Medium,6,8
+T5,Access,High,1.5,4
